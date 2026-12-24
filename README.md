@@ -10,7 +10,7 @@
 ## 下载安装
 
 - 最新版本：[Releases](https://github.com/await-ll/ShortDrama/releases/latest)
-- 当前版本：`v1.0.2`（versionCode `10002`）
+- 当前版本：`v1.0.3`（versionCode `10003`）
 - 支持 Android TV / Android 6.0+（armeabi-v7a）
 - 在线更新清单：`https://raw.githubusercontent.com/await-ll/ShortDrama/main/version.json`
 
@@ -55,6 +55,6 @@
 | --- | --- |
 | ![播放](screenshots/13_player.png) | ![HUD](screenshots/14_player_hud.png) |
 
-| 评论抽屉 |
-| --- |
-| ![评论](screenshots/15_comments.png) |
+| 评论抽屉 | 竖屏视频适配 |
+| --- | --- |
+| ![评论](screenshots/15_comments.png) | ![竖屏播放](screenshots/16_vertical_player.png) |

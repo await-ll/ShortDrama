@@ -1,8 +1,8 @@
 {
-    "versionCode":  10002,
-    "versionName":  "1.0.2",
-    "apkUrl":  "https://github.com/await-ll/ShortDrama/releases/download/v1.0.2/app-release.apk",
-    "sha256":  "33e1c86c18489c325d23745e772ce41879070031a106675191febba6f0a3345d",
-    "changelog":  "v1.0.2：在线更新切换至 GitHub 开源发布仓；冷启动 Tab 懒加载、剧集列表局部刷新与异常兜底；完善播放页弹幕、HUD 点赞收藏评论与评论抽屉体验。",
+    "versionCode":  10003,
+    "versionName":  "1.0.3",
+    "apkUrl":  "https://github.com/await-ll/ShortDrama/releases/download/v1.0.3/app-release.apk",
+    "sha256":  "f0d71621ae2b29dead3cd0f73c3d015b60fa6f07f0efdecf23adb7b7761cbcd8",
+    "changelog":  "v1.0.3：修复竖屏/非16:9剧集视频被拉伸变形的问题（等比居中留黑边）；首页沉浸预览与播放页同步生效。",
     "profileVersion":  "assets"
 }
