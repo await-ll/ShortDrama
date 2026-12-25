@@ -1,8 +1,8 @@
 {
-    "versionCode":  10003,
-    "versionName":  "1.0.3",
-    "apkUrl":  "https://github.com/await-ll/ShortDrama/releases/download/v1.0.3/app-release.apk",
-    "sha256":  "f0d71621ae2b29dead3cd0f73c3d015b60fa6f07f0efdecf23adb7b7761cbcd8",
-    "changelog":  "v1.0.3：修复竖屏/非16:9剧集视频被拉伸变形的问题（等比居中留黑边）；首页沉浸预览与播放页同步生效。",
-    "profileVersion":  "assets"
+  "versionCode": 10004,
+  "versionName": "1.0.4",
+  "apkUrl": "https://github.com/await-ll/ShortDrama/releases/download/v1.0.4/app-release.apk",
+  "sha256": "6f82be669e1a633721a0bf64ad040d932c7956079a1a4aeb74349f75cf1eb819",
+  "changelog": "v1.0.4：推荐页展示点赞数与收藏数，简介通栏两行展示并去掉进度集数与时间，键位提示上移、菜单图标更新；加载浮层去掉多余光带进度条；新增应用图标与 Android TV 横幅并提升清晰度；播放页去掉集间黑场与集数提示；修复竖屏视频比例。",
+  "profileVersion": "assets"
 }
