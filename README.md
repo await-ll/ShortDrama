@@ -1,6 +1,6 @@
 # ShortDrama
 
-短剧播放器（hongguoduanju）Android TV 客户端发布仓库。
+短剧播放器 Android TV 客户端发布仓库。
 
 > 本仓库**不保存项目源码**，仅用于：
 > - 发布 APK（GitHub Releases）
