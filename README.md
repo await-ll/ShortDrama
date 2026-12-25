@@ -12,13 +12,14 @@
 ## 下载安装
 
 - 最新版本：[Releases](https://github.com/await-ll/ShortDrama/releases/latest)
-- 当前版本：`v1.0.4`（versionCode `10004`）
+- 当前版本：`v1.0.5`（versionCode `10005`）
 - 支持 Android TV / Android 6.0+（armeabi-v7a）
 - 在线更新清单：`https://raw.githubusercontent.com/await-ll/ShortDrama/main/version.json`
 
 ## 功能特性
 
 - 沉浸式首页推荐流，上下键切换推荐剧、自动预取/预加载
+- 应用名称「短剧播放器 TV」，深色影院风格界面与金色竖屏卡片图标
 - 推荐页展示评分、热度、点赞数与收藏数，简介通栏两行展示
 - 分类、榜单（两列）、新剧、搜索（含筛选与分页）
 - 详情页选集与首集预取；播放页多清晰度、倍速、睡眠定时

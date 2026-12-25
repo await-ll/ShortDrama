@@ -1,8 +1,8 @@
 {
-  "versionCode": 10004,
-  "versionName": "1.0.4",
-  "apkUrl": "https://github.com/await-ll/ShortDrama/releases/download/v1.0.4/app-release.apk",
-  "sha256": "6f82be669e1a633721a0bf64ad040d932c7956079a1a4aeb74349f75cf1eb819",
-  "changelog": "v1.0.4：推荐页展示点赞数与收藏数，简介通栏两行展示并去掉进度集数与时间，键位提示上移、菜单图标更新；加载浮层去掉多余光带进度条；新增应用图标与 Android TV 横幅并提升清晰度；播放页去掉集间黑场与集数提示；修复竖屏视频比例。",
+  "versionCode": 10005,
+  "versionName": "1.0.5",
+  "apkUrl": "https://github.com/await-ll/ShortDrama/releases/download/v1.0.5/app-release.apk",
+  "sha256": "7f03b511dc331f8af9489b34eb872ad1c8e500195c3fa16aef322b854d83883c",
+  "changelog": "v1.0.5：应用更名为「短剧播放器 TV」，同步更新桌面名称、TV 横幅、设置页标题、默认昵称与设备显示名；清理文档、开源许可文案与README中的旧品牌字样；优化应用图标清晰度与加载体验。",
   "profileVersion": "assets"
 }
