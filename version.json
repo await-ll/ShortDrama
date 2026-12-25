@@ -1,8 +1,8 @@
 {
-  "versionCode": 10005,
-  "versionName": "1.0.5",
-  "apkUrl": "https://github.com/await-ll/ShortDrama/releases/download/v1.0.5/app-release.apk",
-  "sha256": "7f03b511dc331f8af9489b34eb872ad1c8e500195c3fa16aef322b854d83883c",
-  "changelog": "v1.0.5：应用更名为「短剧播放器 TV」，同步更新桌面名称、TV 横幅、设置页标题、默认昵称与设备显示名；清理文档、开源许可文案与README中的旧品牌字样；优化应用图标清晰度与加载体验。",
+  "versionCode": 10006,
+  "versionName": "1.0.6",
+  "apkUrl": "https://github.com/await-ll/ShortDrama/releases/download/v1.0.6/app-release.apk",
+  "sha256": "e824ec65b5345b162cded6e4e8b82be2ae4cfd647bf8bd3224bb84fc6e12d662",
+  "changelog": "v1.0.6：①抽屉账号按钮支持选中态，点击登录直接全屏二维码扫码登录并提示扫码方式；②去掉设置页账号分区；③追更页新增「追更的剧/更新的剧」、预约页新增「已上线（xx）/未上线（xx）」计数；④历史页改分页加载并区分失败/空态，修复投影仪历史为空；⑤剧集网格首帧前预判列数消除换列闪动；⑥标题与二级筛选/管理/展开筛选统一同行大间距布局；⑦检查更新说明按序号展示，下载时显示进度条。",
   "profileVersion": "assets"
 }

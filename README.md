@@ -12,7 +12,7 @@
 ## 下载安装
 
 - 最新版本：[Releases](https://github.com/await-ll/ShortDrama/releases/latest)
-- 当前版本：`v1.0.5`（versionCode `10005`）
+- 当前版本：`v1.0.6`（versionCode `10006`）
 - 支持 Android TV / Android 6.0+（armeabi-v7a）
 - 在线更新清单：`https://raw.githubusercontent.com/await-ll/ShortDrama/main/version.json`
 
@@ -27,6 +27,10 @@
 - 右侧评论抽屉：头像、楼层回复缩进、分页加载
 - 弹幕：进度驱动、表情图标、轨道防重叠
 - 收藏/历史/预约/追更/账号扫码登录与同步
+- 追更页（追更的剧 / 更新的剧）、预约页（已上线（xx）/ 未上线（xx）计数）
+- 抽屉点击登录直接全屏二维码扫码登录；历史分页加载与失败重试
+- 统一标题与二级筛选/管理/展开筛选同行大间距布局；网格首帧预判列数防闪动
+- 检查更新说明按序号展示，下载时显示进度条
 - 在线更新（GitHub Releases）
 - 应用图标与 Android TV 横幅（Banner）
 
@@ -69,6 +73,10 @@
 | 评论抽屉 | 竖屏视频适配 |
 | --- | --- |
 | ![评论](screenshots/15_comments.png) | ![竖屏播放](screenshots/16_vertical_player.png) |
+
+| 追更 · 更新的剧 | 预约 · 已上线 | 预约 · 未上线 |
+| --- | --- | --- |
+| ![追更](screenshots/18_follow_updates.png) | ![预约已上线](screenshots/19_reserve_online.png) | ![预约未上线](screenshots/20_reserve_offline.png) |
 
 ## 开源协议
 
