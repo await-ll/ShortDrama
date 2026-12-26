@@ -21,9 +21,10 @@
 ## 下载安装
 
 - 最新版本：[Releases](https://github.com/await-ll/ShortDrama/releases/latest)
-- 当前版本：`v1.0.9`（versionCode `10009`）
+- 当前版本：`v1.0.10`（versionCode `10010`）
 - 支持 Android TV / Android 6.0+（armeabi-v7a）
 - 在线更新清单：`https://raw.githubusercontent.com/await-ll/ShortDrama/main/version.json`
+- 直连下载镜像：https://await-nginx.iepose.cn/shortdrama/
 
 ## 功能特性
 
@@ -40,7 +41,7 @@
 - 右侧评论抽屉：头像、楼层回复缩进、分页加载
 - 弹幕：进度驱动、表情图标、轨道防重叠；平滑播放时钟逐帧插值，滚动顺滑不卡顿
 - 弹幕点赞数：白色空心爱心 + 常规字重数字，0 时隐藏
-- 打开应用自动检测更新，发现新版本弹出更新弹窗；更新源镜像兜底与短超时回退
+- 打开应用自动检测更新，发现新版本弹出更新弹窗；更新检查与 APK 下载优先 NAS 镜像（https://await-nginx.iepose.cn/shortdrama/），失败自动回退 GitHub
 - 设置页设备信息展示真实本机品牌/型号/Android 版本，并标注固定接口签名设备档案
 - 选集 48dp 紧凑 chip 网格，已看/观看中/当前播放以淡色区分，未观看浅色描边
 - 历史页进入详情自动补齐分集观看状态；推荐页返回确认，1.8 秒内双击返回直退
