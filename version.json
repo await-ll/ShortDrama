@@ -1,8 +1,8 @@
 {
-  "versionCode": 10007,
-  "versionName": "1.0.7",
-  "apkUrl": "https://github.com/await-ll/ShortDrama/releases/download/v1.0.7/app-release.apk",
-  "sha256": "90917ce94c4acde233dcfc622fda7481954744ec8e4e588a6e780bb149961e22",
-  "changelog": "v1.0.7：①播放页 HUD 底部功能统一为图标+状态值；②播放页右上角每半小时整点前后 10 秒显示时钟；③点赞/收藏缺省计数显示 0 并实时更新，新增系列剧推荐与未上线季预约；④弹幕点赞数改为白色空心爱心+常规字重数字，0 时隐藏；⑤推荐页返回退出确认，1.8 秒内双击返回直退；⑥选集改为 48dp 紧凑 chip 网格，已看/观看中/当前播放以淡色区分，未观看加浅色描边；⑦历史页进详情补齐分集观看状态，详情播放按钮可选上次剧集/第一集；⑧推荐页首集播完自动进入播放页续播第二集。",
+  "versionCode": 10008,
+  "versionName": "1.0.8",
+  "apkUrl": "https://github.com/await-ll/ShortDrama/releases/download/v1.0.8/app-release.apk",
+  "sha256": "77ab557efb7caa26e9a6d45b6195fb056068470cea51351d2815f1cc4550fc49",
+  "changelog": "v1.0.8：①打开应用自动检测更新，发现新版本自动弹出更新弹窗（更新说明按序号展示，确认后下载并引导安装）；②更新源增加镜像兜底与短超时快速回退，提升部分网络环境下的检查成功率；③修复带圈序号更新说明重复编号；④弹幕滚动改用平滑播放时钟逐帧插值，修复弹幕移动卡顿/逐秒跳变，暂停、seek、倍速切换均正确同步。",
   "profileVersion": "assets"
 }
