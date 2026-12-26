@@ -1,8 +1,8 @@
 {
-  "versionCode": 10006,
-  "versionName": "1.0.6",
-  "apkUrl": "https://github.com/await-ll/ShortDrama/releases/download/v1.0.6/app-release.apk",
-  "sha256": "e824ec65b5345b162cded6e4e8b82be2ae4cfd647bf8bd3224bb84fc6e12d662",
-  "changelog": "v1.0.6：①抽屉账号按钮支持选中态，点击登录直接全屏二维码扫码登录并提示扫码方式；②去掉设置页账号分区；③追更页新增「追更的剧/更新的剧」、预约页新增「已上线（xx）/未上线（xx）」计数；④历史页改分页加载并区分失败/空态，修复投影仪历史为空；⑤剧集网格首帧前预判列数消除换列闪动；⑥标题与二级筛选/管理/展开筛选统一同行大间距布局；⑦检查更新说明按序号展示，下载时显示进度条。",
+  "versionCode": 10007,
+  "versionName": "1.0.7",
+  "apkUrl": "https://github.com/await-ll/ShortDrama/releases/download/v1.0.7/app-release.apk",
+  "sha256": "90917ce94c4acde233dcfc622fda7481954744ec8e4e588a6e780bb149961e22",
+  "changelog": "v1.0.7：①播放页 HUD 底部功能统一为图标+状态值；②播放页右上角每半小时整点前后 10 秒显示时钟；③点赞/收藏缺省计数显示 0 并实时更新，新增系列剧推荐与未上线季预约；④弹幕点赞数改为白色空心爱心+常规字重数字，0 时隐藏；⑤推荐页返回退出确认，1.8 秒内双击返回直退；⑥选集改为 48dp 紧凑 chip 网格，已看/观看中/当前播放以淡色区分，未观看加浅色描边；⑦历史页进详情补齐分集观看状态，详情播放按钮可选上次剧集/第一集；⑧推荐页首集播完自动进入播放页续播第二集。",
   "profileVersion": "assets"
 }

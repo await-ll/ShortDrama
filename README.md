@@ -21,20 +21,25 @@
 ## 下载安装
 
 - 最新版本：[Releases](https://github.com/await-ll/ShortDrama/releases/latest)
-- 当前版本：`v1.0.6`（versionCode `10006`）
+- 当前版本：`v1.0.7`（versionCode `10007`）
 - 支持 Android TV / Android 6.0+（armeabi-v7a）
 - 在线更新清单：`https://raw.githubusercontent.com/await-ll/ShortDrama/main/version.json`
 
 ## 功能特性
 
-- 沉浸式首页推荐流，上下键切换推荐剧、自动预取/预加载
+- 沉浸式首页推荐流，上下键切换推荐剧、自动预取/预加载；首集播完自动进入播放页续播第二集
 - 应用名称「短剧播放器 TV」，深色影院风格界面与金色竖屏卡片图标
 - 推荐页展示评分、热度、点赞数与收藏数，简介通栏两行展示
 - 分类、榜单（两列）、新剧、搜索（含筛选与分页）
 - 详情页选集与首集预取；播放页多清晰度、倍速、睡眠定时
-- 播放页 HUD：点赞、收藏、评论计数与状态图标
+- 详情页播放按钮支持选择「上次剧集 / 从第一集开始」，无观看记录直接播第一集
+- 播放页 HUD 底部功能统一为图标 + 状态值：清晰度/选集/系列剧/倍速/弹幕/点赞/收藏/评论/睡眠
+- 点赞/收藏缺省计数显示 0 并实时更新；系列剧推荐列表与未上线季预约
+- 播放页右上角定时时钟：每半小时整点前后 10 秒显示 HH:mm
 - 右侧评论抽屉：头像、楼层回复缩进、分页加载
-- 弹幕：进度驱动、表情图标、轨道防重叠
+- 弹幕：进度驱动、表情图标、轨道防重叠；点赞数显示白色空心爱心 + 常规字重数字，0 时隐藏
+- 选集 48dp 紧凑 chip 网格，已看/观看中/当前播放以淡色区分，未观看浅色描边
+- 历史页进入详情自动补齐分集观看状态；推荐页返回确认，1.8 秒内双击返回直退
 - 收藏/历史/预约/追更/账号扫码登录与同步
 - 追更页（追更的剧 / 更新的剧）、预约页（已上线（xx）/ 未上线（xx）计数）
 - 抽屉点击登录直接全屏二维码扫码登录；历史分页加载与失败重试
@@ -86,6 +91,22 @@
 | 追更 · 更新的剧 | 预约 · 已上线 | 预约 · 未上线 |
 | --- | --- | --- |
 | ![追更](screenshots/18_follow_updates.png) | ![预约已上线](screenshots/19_reserve_online.png) | ![预约未上线](screenshots/20_reserve_offline.png) |
+
+| 播放 HUD（图标化） | 选集观看状态 |
+| --- | --- |
+| ![HUD 图标](screenshots/21_player_hud_icons.png) | ![选集状态](screenshots/22_episode_watch_status.png) |
+
+| 历史页进详情观看态 | 系列剧推荐 |
+| --- | --- |
+| ![历史观看态](screenshots/23_history_episode_status.png) | ![系列剧推荐](screenshots/24_series_recommend.png) |
+
+| 未上线季已预约 | 播放起点选择 |
+| --- | --- |
+| ![系列剧已预约](screenshots/25_series_reserved.png) | ![播放起点](screenshots/26_play_choice.png) |
+
+| 推荐页播完自动续播第二集 |
+| --- |
+| ![自动续播第二集](screenshots/27_auto_next_episode.png) |
 
 ## 开源协议
 
