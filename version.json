@@ -1,8 +1,8 @@
 {
-  "versionCode": 10008,
-  "versionName": "1.0.8",
-  "apkUrl": "https://github.com/await-ll/ShortDrama/releases/download/v1.0.8/app-release.apk",
-  "sha256": "77ab557efb7caa26e9a6d45b6195fb056068470cea51351d2815f1cc4550fc49",
-  "changelog": "v1.0.8：①打开应用自动检测更新，发现新版本自动弹出更新弹窗（更新说明按序号展示，确认后下载并引导安装）；②更新源增加镜像兜底与短超时快速回退，提升部分网络环境下的检查成功率；③修复带圈序号更新说明重复编号；④弹幕滚动改用平滑播放时钟逐帧插值，修复弹幕移动卡顿/逐秒跳变，暂停、seek、倍速切换均正确同步。",
+  "versionCode": 10009,
+  "versionName": "1.0.9",
+  "apkUrl": "https://github.com/await-ll/ShortDrama/releases/download/v1.0.9/app-release.apk",
+  "sha256": "70daf5f077682b17aa01e294614072c1c3b7b217802259205c7ed5e5b2e58332",
+  "changelog": "v1.0.9：①设置页设备信息展示真实本机品牌/型号/Android 版本，并明确标注接口签名固定设备档案；②推荐页启用快速起播缓冲策略，起播更快；③推荐页详情内存缓存、相邻推荐剧后台预取与请求去重，切剧更快更稳并避免快速切剧旧请求串台。",
   "profileVersion": "assets"
 }
