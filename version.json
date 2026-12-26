@@ -1,8 +1,8 @@
 {
-  "versionCode": 10009,
-  "versionName": "1.0.9",
-  "apkUrl": "https://github.com/await-ll/ShortDrama/releases/download/v1.0.9/app-release.apk",
-  "sha256": "70daf5f077682b17aa01e294614072c1c3b7b217802259205c7ed5e5b2e58332",
-  "changelog": "v1.0.9：①设置页设备信息展示真实本机品牌/型号/Android 版本，并明确标注接口签名固定设备档案；②推荐页启用快速起播缓冲策略，起播更快；③推荐页详情内存缓存、相邻推荐剧后台预取与请求去重，切剧更快更稳并避免快速切剧旧请求串台。",
+  "versionCode": 10010,
+  "versionName": "1.0.10",
+  "apkUrl": "https://github.com/await-ll/ShortDrama/releases/download/v1.0.10/app-release.apk",
+  "sha256": "1325692deb6d9406b0266e2caeaf9be3edbd09e6fbc89cb725d6a94dc07d3dfa",
+  "changelog": "v1.0.10：①应用更新检查与 APK 下载优先使用 NAS 公开下载站（https://await-nginx.iepose.cn/shortdrama/），下载失败/校验异常时自动清理残片并回退 GitHub Release；②NAS 版本清单不可达时继续回退 GitHub raw 与 jsDelivr 镜像。",
   "profileVersion": "assets"
 }
