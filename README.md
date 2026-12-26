@@ -9,6 +9,15 @@
 >
 > 本项目为**第三方非官方开源学习项目**，与字节跳动等官方平台无任何关联，仅供学习交流，禁止商业用途。使用前请阅读 [免责声明](DISCLAIMER.md)，项目按 [MIT License](LICENSE) 开源。
 
+## 参考项目与网站
+
+本项目在协议研究、界面交互与功能实现过程中参考了以下开源项目与网站：
+
+- [yangbin1322/hongguo-player](https://github.com/yangbin1322/hongguo-player)
+- [hongguoduanju.com](https://hongguoduanju.com/)
+
+以上内容仅作为学习研究与技术实现参考，相关代码、素材、接口及内容权利归各自权利人所有；本项目与上述项目及网站无隶属、合作或授权关系。
+
 ## 下载安装
 
 - 最新版本：[Releases](https://github.com/await-ll/ShortDrama/releases/latest)
