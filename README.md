@@ -21,7 +21,7 @@
 ## 下载安装
 
 - 最新版本：[Releases](https://github.com/await-ll/ShortDrama/releases/latest)
-- 当前版本：`v1.0.7`（versionCode `10007`）
+- 当前版本：`v1.0.8`（versionCode `10008`）
 - 支持 Android TV / Android 6.0+（armeabi-v7a）
 - 在线更新清单：`https://raw.githubusercontent.com/await-ll/ShortDrama/main/version.json`
 
@@ -37,7 +37,9 @@
 - 点赞/收藏缺省计数显示 0 并实时更新；系列剧推荐列表与未上线季预约
 - 播放页右上角定时时钟：每半小时整点前后 10 秒显示 HH:mm
 - 右侧评论抽屉：头像、楼层回复缩进、分页加载
-- 弹幕：进度驱动、表情图标、轨道防重叠；点赞数显示白色空心爱心 + 常规字重数字，0 时隐藏
+- 弹幕：进度驱动、表情图标、轨道防重叠；平滑播放时钟逐帧插值，滚动顺滑不卡顿
+- 弹幕点赞数：白色空心爱心 + 常规字重数字，0 时隐藏
+- 打开应用自动检测更新，发现新版本弹出更新弹窗；更新源镜像兜底与短超时回退
 - 选集 48dp 紧凑 chip 网格，已看/观看中/当前播放以淡色区分，未观看浅色描边
 - 历史页进入详情自动补齐分集观看状态；推荐页返回确认，1.8 秒内双击返回直退
 - 收藏/历史/预约/追更/账号扫码登录与同步
@@ -104,9 +106,9 @@
 | --- | --- |
 | ![系列剧已预约](screenshots/25_series_reserved.png) | ![播放起点](screenshots/26_play_choice.png) |
 
-| 推荐页播完自动续播第二集 |
-| --- |
-| ![自动续播第二集](screenshots/27_auto_next_episode.png) |
+| 推荐页播完自动续播第二集 | 打开应用自动检测更新 |
+| --- | --- |
+| ![自动续播第二集](screenshots/27_auto_next_episode.png) | ![自动更新弹窗](screenshots/28_auto_update.png) |
 
 ## 开源协议
 
